@@ -1,0 +1,4 @@
+interface:
+  display_name: "Payments Hot Intelligence"
+  short_description: "Traceable cross-border payment intelligence"
+  default_prompt: "Use $payments-hot-intelligence to prepare today’s evidence-linked cross-border payments brief."
